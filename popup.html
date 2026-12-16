@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Distraction-Free YouTube</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div class="brand-mark">DF</div>
+      <div>
+        <h1>Distraction-Free YouTube</h1>
+        <p>Choose what stays out of your way.</p>
+      </div>
+    </header>
+
+    <section class="master">
+      <div>
+        <strong>Focus mode</strong>
+        <span>Apply all recommended settings</span>
+      </div>
+      <label class="switch" aria-label="Focus mode">
+        <input id="focusMode" type="checkbox">
+        <span class="slider"></span>
+      </label>
+    </section>
+
+    <section class="settings">
+      <label class="setting">
+        <span><b>Shorts</b><small>Hide Shorts shelves and links</small></span>
+        <input type="checkbox" data-setting="hideShorts">
+      </label>
+      <label class="setting">
+        <span><b>Recommended videos</b><small>Hide suggestions and side panel</small></span>
+        <input type="checkbox" data-setting="hideRecommendations">
+      </label>
+      <label class="setting">
+        <span><b>Comments</b><small>Hide the comments section</small></span>
+        <input type="checkbox" data-setting="hideComments">
+      </label>
+      <label class="setting">
+        <span><b>Home feed</b><small>Hide the homepage video grid</small></span>
+        <input type="checkbox" data-setting="hideHomeFeed">
+      </label>
+      <label class="setting">
+        <span><b>Explore &amp; trending</b><small>Hide distracting navigation links</small></span>
+        <input type="checkbox" data-setting="hideExplore">
+      </label>
+      <label class="setting">
+        <span><b>End-screen cards</b><small>Hide video end-screen suggestions</small></span>
+        <input type="checkbox" data-setting="hideEndscreen">
+      </label>
+      <label class="setting">
+        <span><b>Merchandise &amp; promotions</b><small>Hide shopping and paid promotion panels</small></span>
+        <input type="checkbox" data-setting="hidePromotions">
+      </label>
+    </section>
+
+    <footer>
+      <span id="status" role="status">Settings save automatically.</span>
+      <button id="reset" type="button">Reset defaults</button>
+    </footer>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>

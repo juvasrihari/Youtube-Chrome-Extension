@@ -1,0 +1,52 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0; width: 340px; color: #202124; background: #f7f8fa;
+  font: 13px/1.4 Arial, sans-serif;
+}
+.app { padding: 16px; }
+header { display: flex; gap: 11px; align-items: center; margin-bottom: 15px; }
+.brand-mark {
+  width: 42px; height: 42px; display: grid; place-items: center;
+  border-radius: 12px; background: #202124; color: white; font-weight: 800;
+  letter-spacing: -1px;
+}
+h1 { font-size: 15px; margin: 0 0 3px; }
+header p { color: #687078; margin: 0; font-size: 11px; }
+.master {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 12px; background: #fff; border: 1px solid #e4e7eb;
+  border-radius: 10px; margin-bottom: 10px;
+}
+.master strong, .master span { display: block; }
+.master span { color: #687078; font-size: 11px; margin-top: 2px; }
+.settings {
+  background: white; border: 1px solid #e4e7eb; border-radius: 10px;
+  padding: 2px 12px;
+}
+.setting {
+  display: flex; justify-content: space-between; align-items: center;
+  min-height: 48px; border-bottom: 1px solid #edf0f2; gap: 12px;
+}
+.setting:last-child { border-bottom: 0; }
+.setting b, .setting small { display: block; }
+.setting small { color: #687078; font-size: 11px; margin-top: 2px; }
+input[type="checkbox"] { width: 16px; height: 16px; accent-color: #202124; flex: 0 0 auto; }
+.switch { position: relative; display: inline-block; width: 38px; height: 22px; }
+.switch input { opacity: 0; width: 0; height: 0; }
+.slider {
+  position: absolute; inset: 0; cursor: pointer; border-radius: 20px;
+  background: #c7cbd1; transition: .2s;
+}
+.slider:before {
+  content: ""; position: absolute; width: 16px; height: 16px; left: 3px; top: 3px;
+  border-radius: 50%; background: white; transition: .2s;
+}
+.switch input:checked + .slider { background: #202124; }
+.switch input:checked + .slider:before { transform: translateX(16px); }
+footer { display: flex; justify-content: space-between; align-items: center; padding-top: 12px; }
+#status { color: #687078; font-size: 10px; }
+button {
+  border: 1px solid #d9dde2; background: white; color: #333;
+  padding: 6px 9px; border-radius: 7px; cursor: pointer; font-size: 11px;
+}
+button:hover { background: #eef0f2; }
